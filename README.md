@@ -134,6 +134,6 @@ To report a bug, request a feature or submit a pull request, see the [contributo
 
 ## Licence
 
-NuGetToCentral is [MIT licensed](https://github.com/glennawatson/NuGetToCentral/blob/master/LICENSE).
+NuGetToCentral is [MIT licensed](https://github.com/glennawatson/NuGetToCentral/blob/main/LICENSE).
 
 See [GitHub releases](https://github.com/glennawatson/NuGetToCentral/releases) for version notes, source commits and NuGet downloads.
