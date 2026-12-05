@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="global.json" />
+    <File Path="testconfig.json" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NuGetToCentral.Tests/NuGetToCentral.Tests.csproj" />
+  </Folder>
+  <Project Path="NuGetToCentral/NuGetToCentral.csproj" />
+</Solution>

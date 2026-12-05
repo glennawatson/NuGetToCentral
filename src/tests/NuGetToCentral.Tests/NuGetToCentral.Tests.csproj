@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="..\..\NuGetToCentral\NuGetToCentral.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The tests load MSBuild from the installed SDK through MSBuildLocator, so the MSBuild assemblies must not be copied. -->
+    <PackageReference Include="Microsoft.Build" ExcludeAssets="runtime" />
+    <PackageReference Include="Microsoft.Build.Framework" ExcludeAssets="runtime" />
+    <PackageReference Include="Microsoft.Build.Locator" />
+  </ItemGroup>
+</Project>
